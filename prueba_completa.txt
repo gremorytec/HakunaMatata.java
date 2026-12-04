@@ -1,0 +1,28 @@
+func entero duplicar(entero n) {
+    entero resultado = n * 2;
+    retorno resultado;
+}
+proc mostrar(cadena mensaje) {
+    escribir(mensaje);
+}
+inicio principal() {
+    entero i = 0;
+    vector entero valores[4];
+    matriz entero tabla[2,3];
+    valores[0] = duplicar(i);
+    tabla[1,2] = valores[0];
+    si (i < 2 && verdadero) {
+        i = i + 1;
+    } sino si (i == 2) {
+        i = i + 1;
+    } sino {
+        i = 0;
+    }
+    mientras (i < 3) {
+        i = i + 1;
+    }
+    para (i = 0; i < 2; i++) {
+        escribir(tabla[1,2]);
+    }
+    mostrar("Listo");
+} fin

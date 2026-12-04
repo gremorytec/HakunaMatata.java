@@ -1,0 +1,6 @@
+inicio principal() {
+    entero i = 3;
+    para (i = 3; i > 0; i--) {
+        escribir(i);
+    }
+} fin

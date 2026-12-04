@@ -1,0 +1,3 @@
+inicio principal() {
+    entero valor = 1 @ 2;
+} fin

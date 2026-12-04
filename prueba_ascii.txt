@@ -1,0 +1,4 @@
+inicio principal() {
+    cadena año = "Información";
+    escribir(año);
+} fin

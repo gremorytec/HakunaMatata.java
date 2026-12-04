@@ -1,0 +1,6 @@
+inicio principal() {
+    entero a = 5;
+    flotante b = 10.1;
+    flotante suma = a + b;
+    escribir("La suma es: " + suma);
+} fin

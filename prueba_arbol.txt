@@ -1,0 +1,5 @@
+inicio principal() {
+    entero a = 5;
+    flotante b = 10.1;
+    escribir("Hola");
+} fin

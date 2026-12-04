@@ -1,0 +1,6 @@
+inicio principal() {
+    entero valor = 1;
+    si (valor) {
+        escribir(valor);
+    }
+} fin
